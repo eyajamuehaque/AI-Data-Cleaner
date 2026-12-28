@@ -5,7 +5,7 @@
  * stay in memory as blob: URLs), so they can never end up in this cache.
  */
 const VERSION = "ai-data-cleaner-v1";
-const PAGES = ["/", "/how-it-works", "/features", "/privacy", "/faq", "/about"];
+const PAGES = ["/", "/video", "/how-it-works", "/features", "/privacy", "/faq", "/about"];
 const STATIC = ["/manifest.webmanifest", "/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { downloadBytes, upload, waitForStage } from "./helpers";
 
-const PAGES = ["/", "/how-it-works", "/features", "/privacy", "/faq", "/about"];
+const PAGES = ["/", "/video", "/how-it-works", "/features", "/privacy", "/faq", "/about"];
 
 test.use({ actionTimeout: 10_000 });
 

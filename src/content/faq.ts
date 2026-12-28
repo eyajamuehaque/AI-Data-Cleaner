@@ -67,6 +67,13 @@ export const FAQ: FaqItem[] = [
     ],
   },
   {
+    q: "Can I remove metadata from videos?",
+    a: [
+      "Yes. The Video Cleaner page supports MP4, MOV, M4V, 3GP, WebM and MKV files up to 4 GB. It removes GPS location, dates, camera and software details, titles, XMP and Content Credentials without re-encoding, so there is no quality loss. Videos are processed on your device, just like images.",
+      "It does not inspect data hidden inside the compressed picture or sound, and subtitles or data tracks in WebM, MKV and fragmented MP4 files are kept. The page tells you when a video has them.",
+    ],
+  },
+  {
     q: "Can I clean multiple images?",
     a: ["Yes. Add as many images as you like (up to 200 per session). They are processed in parallel with a limit suited to your device, and one failing file never stops the rest. You can download everything in a single ZIP file that also contains a processing report."],
   },

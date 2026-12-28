@@ -73,6 +73,12 @@ export default function HomePage() {
               Learn How It Works
             </Link>
           </div>
+          <p className="mt-6 text-[14px] text-muted">
+            Have a video?{" "}
+            <Link href="/video" className="font-medium text-accent hover:underline">
+              Remove video metadata
+            </Link>
+          </p>
           <p className="mt-6 text-[12.5px] text-subtle">Your Images. Your Device. Your Privacy.</p>
         </div>
       </section>

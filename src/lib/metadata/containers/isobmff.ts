@@ -10,16 +10,16 @@ import { ascii, bytesOf, decodeUtf8, indexOfBytes, u16be, u32be } from "../../ut
 import { stripExifHeader } from "../exif-tiff";
 import { emptyScan, type ContainerScan, type RawElement } from "./types";
 
-const C2PA_UUID = new Uint8Array([0xd8, 0xfe, 0xc3, 0xd6, 0x1b, 0x0e, 0x48, 0x3c, 0x92, 0x97, 0x58, 0x28, 0x87, 0x7e, 0xc4, 0x81]);
+export const C2PA_UUID = new Uint8Array([0xd8, 0xfe, 0xc3, 0xd6, 0x1b, 0x0e, 0x48, 0x3c, 0x92, 0x97, 0x58, 0x28, 0x87, 0x7e, 0xc4, 0x81]);
 
-interface Box {
+export interface Box {
   type: string;
   start: number;
   dataStart: number;
   end: number;
 }
 
-function* boxes(b: Uint8Array, start: number, end: number): Generator<Box> {
+export function* boxes(b: Uint8Array, start: number, end: number): Generator<Box> {
   let o = start;
   let guard = 0;
   while (o + 8 <= end && guard++ < 10000) {

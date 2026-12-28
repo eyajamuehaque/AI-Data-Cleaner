@@ -4,6 +4,7 @@
 import { decodeBitmap } from "@/lib/image/image-decoder";
 import { fitWithin, renderImage } from "@/lib/image/render";
 import { cleanImageBytes, scanBytes, verifyBytes } from "@/lib/metadata/pipeline";
+import { cleanVideo, scanVideo } from "@/lib/video";
 import type { ImageFormat } from "@/types/image";
 import type { ProbeResult, WorkerRequest, WorkerResponseMap } from "./protocol";
 
@@ -26,6 +27,10 @@ export async function handle(req: WorkerRequest): Promise<WorkerResponseMap[keyo
       return cleanImageBytes(await bytesOf(req.file), req.format, req.options);
     case "verify":
       return verifyBytes(await bytesOf(req.file), req.format, req.options, req.original, req.reencoded);
+    case "video-scan":
+      return scanVideo(req.file, req.options);
+    case "video-clean":
+      return cleanVideo(req.file, req.options);
     case "render": {
       const bmp = await toBitmap(req.source, req.format);
       try {

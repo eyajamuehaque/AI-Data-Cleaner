@@ -25,6 +25,8 @@ export default function PrivacyPage() {
           <li>No analytics, advertising or tracking scripts are included.</li>
         </ul>
 
+        <p>Videos are handled the same way as images: they are opened and cleaned in your browser and never uploaded.</p>
+
         <h2>How processing works</h2>
         <p>
           The website is hosted as static files (HTML, CSS, JavaScript, fonts and icons). When you select images, your browser grants the page temporary

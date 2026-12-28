@@ -19,7 +19,7 @@ ctx.onmessage = async (event: MessageEvent<WorkerEnvelope>) => {
     ctx.postMessage({ id, ok: true, result } satisfies WorkerReply, transfer);
   } catch (e) {
     const err = e instanceof Error ? e : new Error("Processing failed.");
-    const message = err instanceof RangeError ? "Insufficient device memory to process this image." : err.message;
+    const message = err instanceof RangeError ? "Insufficient device memory to process this file." : err.message;
     ctx.postMessage({ id, ok: false, error: message, name: err.name } satisfies WorkerReply);
   }
 };

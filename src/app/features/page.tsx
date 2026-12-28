@@ -36,6 +36,16 @@ const GROUPS = [
     ],
   },
   {
+    title: "Video cleaner",
+    items: [
+      "MP4, MOV, M4V, 3GP, WebM and MKV",
+      "Removes GPS location, dates, camera and software details, XMP and C2PA",
+      "Removes action-camera data tracks from MP4 and MOV",
+      "No re-encoding: picture and sound stay unchanged",
+      "Every cleaned video is read again to verify the result",
+    ],
+  },
+  {
     title: "Preview",
     items: ["Before/after comparison slider", "Zoom and pan up to 800%", "Dimension and file-size comparison", "Next / previous navigation across a batch"],
   },

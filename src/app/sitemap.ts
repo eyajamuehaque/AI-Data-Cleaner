@@ -4,6 +4,7 @@ import { SITE } from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     { path: "", priority: 1 },
+    { path: "/video", priority: 0.9 },
     { path: "/how-it-works", priority: 0.8 },
     { path: "/features", priority: 0.8 },
     { path: "/faq", priority: 0.7 },

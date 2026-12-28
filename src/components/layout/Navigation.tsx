@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils/cn";
 
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
+  { href: "/video", label: "Video Cleaner" },
   { href: "/how-it-works", label: "How It Works" },
   { href: "/features", label: "Features" },
   { href: "/privacy", label: "Privacy" },

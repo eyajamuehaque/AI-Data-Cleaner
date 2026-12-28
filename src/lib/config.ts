@@ -5,6 +5,8 @@
 export const LIMITS = {
   /** Maximum size of a single input file. */
   maxFileBytes: Number(process.env.NEXT_PUBLIC_MAX_FILE_MB ?? 100) * 1024 * 1024,
+  /** Videos are never loaded into memory as a whole, so they may be much larger. */
+  maxVideoBytes: 4 * 1024 ** 3,
   /** Maximum number of files in one session. */
   maxFiles: 200,
   /** Decoding beyond this pixel count is refused (≈ 1 GB of RGBA memory at 268 MP). */
